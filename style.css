@@ -1,0 +1,202 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b49a0;
+}
+
+ul {
+  list-style: none;
+}
+
+.preloader {
+  align-items: center;
+  background-color: #192531;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  z-index: 20;
+}
+
+.preloader h2 {
+  color: #fff;
+  font-size: 25pt;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  width: 80%;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.menu .title-reset {
+  display: none;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title-result {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  width: 100%;
+}
+
+.title-result h1 {
+  font-size: 50pt;
+}
+
+.title-result span {
+  font-size: 25pt;
+  margin-left: 10px;
+}
+
+.menu .btn-group {
+  align-items: center;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.btn-group button,
+#btn-reset {
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-size: 14pt;
+  text-transform: uppercase;
+  width: 150px;
+  height: 100px;
+  margin: 5px;
+}
+
+.btn-group button:hover {
+  border: 1px solid #c3021f;
+}
+
+.result {
+  display: none;
+  justify-content: center;
+  width: 100%;
+}
+
+#myList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10;
+  width: 100%;
+  height: 300px;
+  padding: 0;
+}
+
+.banner-item {
+  align-items: flex-end;
+  background-size: cover;
+  display: flex;
+  width: 250px;
+  height: 350px;
+  margin-bottom: 5px;
+}
+
+.name-item {
+  background-color: rgba(0, 0, 0, 0.9);
+  width: 100%;
+  padding: 15px;
+}
+
+.name-item strong {
+  color: #fff;
+  font-size: 13pt;
+  font-weight: bold;
+}
+
+#container.fetching .preloader {
+  display: flex;
+}
+
+@media (max-width: 1000px) {
+  .content {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .btn-group,
+  .title-reset,
+  .title-result {
+    flex-direction: column;
+  }
+
+  #myList {
+    gap: 10px;
+    grid-template-columns: repeat(3, 0.5fr);
+    width: auto;
+  }
+}
+
+@media (max-width: 773px) {
+  .content {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .btn-group,
+  .title-reset,
+  .title-result {
+    flex-direction: column;
+  }
+
+  #myList {
+    gap: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    width: auto;
+  }
+}
+
+@media (max-width: 650px) {
+  .content {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .btn-group,
+  .title-reset,
+  .title-result {
+    flex-direction: column;
+  }
+
+  .title-result h1 {
+    margin-bottom: 5px;
+  }
+
+  #myList {
+    grid-template-columns: 1fr;
+    width: auto;
+  }
+}

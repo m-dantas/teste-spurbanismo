@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset='utf-8'>
+  <title>Nasa Projects</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+  <div id="container">
+    <div class="preloader">
+      <img src="https://media.tenor.com/images/dc656eb13a82bac41573b5f218650eac/tenor.gif" alt="gif nasa" />
+      <h2>Carregando...</h2>
+    </div>
+
+    <div class="content">
+
+      <div class="menu">
+        <div class="btn-group">
+          <button id="btn-mercury" type="button" onclick="getNasa('project-mercury', this)">
+            mercury
+            <span>1961 - 1963</span>
+          </button>
+          <button id="btn-gemini" type="button" onclick="getNasa('project-gemini', this)">
+            gemini
+            <span>1965 - 1966</span>
+          </button>
+          <button id="btn-apollo" type="button" onclick="getNasa('project-apollo', this)">
+            apollo
+            <span>1967 - 1972</span>
+          </button>
+        </div>
+
+        <div class="title-reset">
+          <div class="title-result">
+            <!--
+              build with js
+            -->
+          </div>
+          <button id="btn-reset" type="button" onclick="resetButtons(['btn-mercury', 'btn-gemini', 'btn-apollo'], this)"
+            disabled>
+            reset
+          </button>
+        </div>
+      </div>
+
+      <div class="result">
+        <ul id="myList">
+          <!--
+            resultado da query
+          -->
+        </ul>
+      </div>
+
+    </div>
+  </div>
+  <script src="main.js" defer></script>
+</body>
+
+</html>
